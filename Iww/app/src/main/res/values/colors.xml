@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <!-- ==================== 背景颜色 ==================== -->
+    <color name="background">#F0F3F8</color>
+    <color name="settings_background">#F5F5F5</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ==================== 卡片背景 ==================== -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_background_secondary">#FAFAFA</color>
+    <color name="card_background_bottom">#FAFAFA</color>
+
+    <!-- ==================== 文字颜色 ==================== -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_link">#0066CC</color>
+
+</resources>

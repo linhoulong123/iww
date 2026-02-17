@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Iww</string>
+    <string name="iww">iww</string>
+    <string name="version_name">v1.0.0</string>
+    <string name="random_quote">撒下勤奋的种子,收获金色的果实</string>
+    <string name="application">支持应用</string>
+    <string name="application_1">6个应用</string>
+    <string name="qr_code_1">支持开发</string>
+    <string name="qr_code_2">向作者捐赠以表示支持。</string>
+    <string name="qr_code_3">立即捐赠</string>
+    <string name="qr_code">二维码</string>
+    <string name="todo">TODO</string>
+    <string name="home">首页</string>
+    <string name="settimg">设置</string>
+    <string name="regard_to">关于</string>
+    <string name="wehat">微信</string>
+    <string name="douyin">抖音</string>
+
+</resources>

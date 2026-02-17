@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>com.tencent.mm</item>           <!-- WeChat -->
+        <item>com.tencent.qq</item>           <!-- QQ -->
+        <item>com.ss.android.ugc.aweme</item> <!-- Douyin -->
+        <item>com.smile.gifmaker</item>       <!-- KuaiShou International -->
+        <item>com.kuaishou</item>             <!-- KuaiShou Domestic -->
+        <item>com.sina.weibo</item>           <!-- Weibo -->
+        <item>com.baidu.BaiduMap</item>       <!-- Baidu Map -->
+    </string-array>
+</resources>
